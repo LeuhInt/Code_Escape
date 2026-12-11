@@ -1,0 +1,49 @@
+[
+  {
+    "id": "desafio_soma",
+    "tipo": "operadores_numericos",
+    "titulo": "Cálculo de Energia - Nível 2.1",
+    "dica": "--- REGISTRO DE ENERGIA ---\nO gerador precisa de 100 unidades de 'energia'.\n\nSome as variáveis 'a' e 'b' para\nobter o valor de 'energia'.",
+    "instrucao_terminal": "Desafio: REGISTRO DE ENERGIA",
+    "resumo_enunciado": "Objetivo: complete a expressão somando as variáveis 'a' e 'b' para definir 'energia'.",
+    "codigo_inicial": "a = 40\nb = 60\nenergia = ",
+    "variavel": "energia",
+    "valor_esperado": 100,
+    "respostas_aceitas": [
+      "a = 40\nb = 60\nenergia = a + b",
+      "a = 40\nb = 60\nenergia = b + a"
+    ],
+    "dica_erro": "Use o operador '+' para somar as variáveis 'a' e 'b' (ex: energia = a + b) em vez de digitar o número fixo."
+  },
+  {
+    "id": "desafio_concatenacao",
+    "tipo": "operadores_string",
+    "titulo": "Protocolo de Fusão - Nível 2.2",
+    "dica": "--- SISTEMA DE COMUNICAÇÃO ---\nPara formar a variável 'codigo', combine\nos textos de 'texto1' e 'texto2'.",
+    "instrucao_terminal": "Desafio: SISTEMA DE COMUNICAÇÃO",
+    "resumo_enunciado": "Objetivo: concatene as variáveis 'texto1' e 'texto2' na variável 'codigo'.",
+    "codigo_inicial": "texto1 = \"CODE\"\ntexto2 = \"ESCAPE\"\ncodigo = ",
+    "variavel": "codigo",
+    "valor_esperado": "CODEESCAPE",
+    "respostas_aceitas": [
+      "texto1 = \"CODE\"\ntexto2 = \"ESCAPE\"\ncodigo = texto1 + texto2"
+    ],
+    "dica_erro": "Em Python, o operador '+' também une (concatena) strings: use texto1 + texto2 na ordem correta."
+  },
+  {
+    "id": "desafio_incremento",
+    "tipo": "atualizacao_variavel",
+    "titulo": "Sobrecarga de Sistema - Nível 2.3",
+    "dica": "--- CONTROLE DE PRESSÃO ---\nA variável 'pressao' atual é 50.\n\nPara liberar a trava da sala, some 10\nao valor atual de 'pressao'.",
+    "instrucao_terminal": "Desafio: CONTROLE DE PRESSÃO",
+    "resumo_enunciado": "Objetivo: some 10 ao valor atual da variável 'pressao' (na linha 2).",
+    "codigo_inicial": "pressao = 50\n",
+    "variavel": "pressao",
+    "valor_esperado": 60,
+    "respostas_aceitas": [
+      "pressao = 50\npressao = pressao + 10",
+      "pressao = 50\npressao += 10"
+    ],
+    "dica_erro": "Atualize a própria variável somando 10 a ela mesma (pressao = pressao + 10 ou pressao += 10)."
+  }
+]

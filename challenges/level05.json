@@ -1,0 +1,47 @@
+[
+  {
+    "id": "desafio_criacao_lista",
+    "tipo": "lista_base",
+    "titulo": "Inventário de Sobrevivência - Nível 5.1",
+    "dica": "--- BANCO DE DADOS ---\nCrie uma lista chamada 'itens'\ncontendo os números 1, 2 e 3.",
+    "instrucao_terminal": "Desafio: BANCO DE DADOS",
+    "resumo_enunciado": "Objetivo: crie uma lista chamada 'itens' contendo os números 1, 2 e 3.",
+    "codigo_inicial": "",
+    "variavel": "itens",
+    "valor_esperado": [1, 2, 3],
+    "respostas_aceitas": [
+      "itens = [1, 2, 3]"
+    ],
+    "dica_erro": "Em Python, listas são definidas entre colchetes e separadas por vírgula (ex: itens = [1, 2, 3])."
+  },
+  {
+    "id": "desafio_append_lista",
+    "tipo": "metodo_append",
+    "titulo": "Registro de Novo Log - Nível 5.2",
+    "dica": "--- ATUALIZAR INVENTÁRIO ---\nPara adicionar a palavra \"chave\" \nao final da lista 'inventario',\nuse o método append.",
+    "instrucao_terminal": "Desafio: ATUALIZAR INVENTÁRIO",
+    "resumo_enunciado": "Objetivo: adicione a string \"chave\" ao final da lista 'inventario' usando .append() (na linha 2).",
+    "codigo_inicial": "inventario = [\"mapa\", \"lanterna\"]\n",
+    "variavel": "inventario",
+    "valor_esperado": ["mapa", "lanterna", "chave"],
+    "respostas_aceitas": [
+      "inventario = [\"mapa\", \"lanterna\"]\ninventario.append(\"chave\")"
+    ],
+    "dica_erro": "Use o método append com parênteses e aspas na string (ex: inventario.append(\"chave\"))."
+  },
+  {
+    "id": "desafio_tamanho_lista",
+    "tipo": "funcao_len",
+    "titulo": "Medidor de Dados - Nível 5.3",
+    "dica": "--- CHECAGEM DE CAPACIDADE ---\nGuarde na variável 'total' \no tamanho da lista 'dados'\nusando a função len().",
+    "instrucao_terminal": "Desafio: CHECAGEM DE CAPACIDADE",
+    "resumo_enunciado": "Objetivo: armazene na variável 'total' o tamanho da lista 'dados' usando len() (na linha 2).",
+    "codigo_inicial": "dados = [10, 20, 30, 40]\n",
+    "variavel": "total",
+    "valor_esperado": 4,
+    "respostas_aceitas": [
+      "dados = [10, 20, 30, 40]\ntotal = len(dados)"
+    ],
+    "dica_erro": "Passe o nome da lista dentro da função len() e atribua à variável 'total' (ex: total = len(dados))."
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "desafio_while_contagem",
+    "tipo": "laco_while",
+    "titulo": "Contador de Decolagem - Nível 4.1",
+    "dica": "--- CONTAGEM REGRESSIVA ---\nPara decrementar o contador em um laço while:\n\nEscreva a atualização que diminui\n 1 da variável 'contador'.",
+    "instrucao_terminal": "Desafio: CONTAGEM REGRESSIVA",
+    "resumo_enunciado": "Objetivo: subtraia 1 do valor atual da variável 'contador'.",
+    "codigo_inicial": "",
+    "variavel": "contador",
+    "respostas_aceitas": [
+      "contador = contador - 1",
+      "contador -= 1"
+    ],
+    "dica_erro": "Dica: atualize a própria variável 'contador' subtraindo 1 (ex: contador = contador - 1 ou contador -= 1)."
+  },
+  {
+    "id": "desafio_for_range",
+    "tipo": "laco_for",
+    "titulo": "Sequência de Execução - Nível 4.2",
+    "dica": "--- LOOP DE REPETIÇÃO ---\nCrie um laço 'for' que repete uma variável 'i'\n num alcance (range) de 5 vezes.\n\nUse 'pass' indentado dentro do laço.",
+    "instrucao_terminal": "Desafio: LOOP DE REPETIÇÃO",
+    "resumo_enunciado": "Objetivo: crie um laço 'for' com a variável 'i' usando range(5) e 'pass' indentado na linha abaixo.",
+    "codigo_inicial": "",
+    "variavel": "i",
+    "respostas_aceitas": [
+      "for i in range(5):\n    pass",
+      "for i in range(0, 5):\n    pass"
+    ],
+    "dica_erro": "Dica: escreva 'for i in range(5):' na primeira linha e '    pass' indentado na linha seguinte."
+  },
+  {
+    "id": "desafio_soma_loop",
+    "tipo": "acumulador",
+    "titulo": "Acumulador de Dados - Nível 4.3",
+    "dica": "--- PROCESSAMENTO EM LOTE ---\nDentro do loop, adicione o valor\n de 'item' à variável 'total'.",
+    "instrucao_terminal": "Desafio: PROCESSAMENTO EM LOTE",
+    "resumo_enunciado": "Objetivo: some o valor de 'item' à variável acumuladora 'total'.",
+    "codigo_inicial": "",
+    "variavel": "total",
+    "respostas_aceitas": [
+      "total = total + item",
+      "total += item"
+    ],
+    "dica_erro": "Dica: some 'item' ao valor existente em 'total' (ex: total = total + item ou total += item)."
+  }
+]

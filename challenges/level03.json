@@ -1,0 +1,48 @@
+[
+  {
+    "id": "desafio_if_simples",
+    "tipo": "condicional_if",
+    "titulo": "Verificação de Segurança - Nível 3.1",
+    "dica": "--- SENSOR DE SEGURANÇA ---\nEscreva uma estrutura condicional que\nverifica se a 'chave' é igual a True.\nSe for verdadeira, a variável\n'porta' deve receber \"aberta\".",
+    "instrucao_terminal": "Desafio: SENSOR DE SEGURANÇA",
+    "resumo_enunciado": "Objetivo: se 'chave' for igual a True, atribua \"aberta\" à variável 'porta' (bloco indentado).",
+    "codigo_inicial": "",
+    "variavel": "porta",
+    "valor_esperado": "aberta",
+    "respostas_aceitas": [
+      "if chave == True:\n    porta = \"aberta\"",
+      "if chave:\n    porta = \"aberta\""
+    ],
+    "dica_erro": "Use dois-pontos (:) após 'if chave == True' e indente a linha seguinte com 4 espaços (ou Tab)."
+  },
+  {
+    "id": "desafio_if_else",
+    "tipo": "condicional_if_else",
+    "titulo": "Controle de Acesso por Nível - Nível 3.2",
+    "dica": "--- PAINEL DE AUTENTICAÇÃO ---\nSe o 'nivel' for maior ou igual a 5,\nautorize o 'acesso' para True.",
+    "instrucao_terminal": "Desafio: PAINEL DE AUTENTICAÇÃO",
+    "resumo_enunciado": "Objetivo: verifique se 'nivel' >= 5; em caso positivo, defina 'acesso' = True.",
+    "codigo_inicial": "",
+    "variavel": "acesso",
+    "valor_esperado": true,
+    "respostas_aceitas": [
+      "if nivel >= 5:\n    acesso = True"
+    ],
+    "dica_erro": "Verifique o operador maior ou igual (>=), os dois-pontos (:) e a indentação de 4 espaços antes de 'acesso = True'."
+  },
+  {
+    "id": "desafio_desconto",
+    "tipo": "operadores_comparacao",
+    "titulo": "Checagem de Temperatura - Nível 3.3",
+    "dica": "--- SISTEMA DE RESFRIAMENTO ---\nVerifique se a 'temp' é maior que 100.\nSe for, ligue o cooler\nsetando 'cooler' para True.",
+    "instrucao_terminal": "Desafio: SISTEMA DE RESFRIAMENTO",
+    "resumo_enunciado": "Objetivo: se 'temp' > 100, atribua True à variável 'cooler'.",
+    "codigo_inicial": "",
+    "variavel": "cooler",
+    "valor_esperado": true,
+    "respostas_aceitas": [
+      "if temp > 100:\n    cooler = True"
+    ],
+    "dica_erro": "Escreva 'if temp > 100:' na primeira linha e '    cooler = True' indentado na linha abaixo."
+  }
+]

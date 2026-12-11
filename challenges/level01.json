@@ -1,0 +1,47 @@
+[
+  {
+    "id": "desafio_bool",
+    "tipo": "booleano",
+    "titulo": "Manual de Segurança - Nível 1.1",
+    "dica": "--- REGISTRO DE SEGURANÇA ---\nA porta principal está bloqueada\npelo sistema de segurança.\n\nAtualmente, a variável 'porta_trancada'\nestá configurada como True.",
+    "instrucao_terminal": "Desafio: REGISTRO DE SEGURANÇA",
+    "resumo_enunciado": "Objetivo: altere o valor da variável booleana 'porta_trancada' para False.",
+    "codigo_inicial": "",
+    "variavel": "porta_trancada",
+    "valor_esperado": false,
+    "respostas_aceitas": [
+      "porta_trancada = False"
+    ],
+    "dica_erro": "Em Python, valores booleanos começam com letra maiúscula (True ou False) e não levam aspas."
+  },
+  {
+    "id": "desafio_int",
+    "tipo": "inteiro",
+    "titulo": "Controle Térmico - Nível 1.2",
+    "dica": "--- CONTROLE TÉRMICO ---\nO sistema da sala está superaquecido.\n\nPara estabilizar a instalação,\na variável 'temperatura' precisa ser\najustada para exatamente 25.",
+    "instrucao_terminal": "Desafio: CONTROLE TÉRMICO",
+    "resumo_enunciado": "Objetivo: atribua o número inteiro 25 à variável 'temperatura'.",
+    "codigo_inicial": "",
+    "variavel": "temperatura",
+    "valor_esperado": 25,
+    "respostas_aceitas": [
+      "temperatura = 25"
+    ],
+    "dica_erro": "Números inteiros são atribuídos diretamente sem aspas (ex: temperatura = 25)."
+  },
+  {
+    "id": "desafio_string",
+    "tipo": "string",
+    "titulo": "Credencial - Nível 1.3",
+    "dica": "--- PROTOCOLO DE ACESSO ---\nO terminal exige confirmação.\n\nA variável 'senha_acesso' deve\nreceber o texto LIBERAR.",
+    "instrucao_terminal": "Desafio: PROTOCOLO DE ACESSO",
+    "resumo_enunciado": "Objetivo: atribua o texto \"LIBERAR\" à variável 'senha_acesso'.",
+    "codigo_inicial": "",
+    "variavel": "senha_acesso",
+    "valor_esperado": "LIBERAR",
+    "respostas_aceitas": [
+      "senha_acesso = \"LIBERAR\""
+    ],
+    "dica_erro": "Textos (strings) em Python precisam estar entre aspas duplas ou simples (ex: \"LIBERAR\")."
+  }
+]

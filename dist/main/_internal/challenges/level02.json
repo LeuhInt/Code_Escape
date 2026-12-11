@@ -1,0 +1,26 @@
+[
+  {
+    "id": "desafio_soma",
+    "tipo": "operadores_numericos",
+    "titulo": "Cálculo de Energia - Nível 2.1",
+    "dica": "--- REGISTRO DE ENERGIA ---\nO gerador precisa de 100 unidades de 'energia'.\n\nVocê tem as variáveis:\na = 40\nb = 60.",
+    "instrucao_terminal": "Desafio: REGISTRO DE ENERGIA ",
+    "resposta_correta": "energia=a+b"
+  },
+  {
+    "id": "desafio_concatenacao",
+    "tipo": "operadores_string",
+    "titulo": "Protocolo de Fusão - Nível 2.2",
+    "dica": "--- SISTEMA DE COMUNICAÇÃO ---\nPara formar o ‘código’ final, combine os textos.\n\nVocê tem:\ntexto1 = \"CODE\"\ntexto2 = \"ESCAPE\”.",
+    "instrucao_terminal": "Desafio: SISTEMA DE COMUNICAÇÃO",
+    "resposta_correta": "codigo=texto1+texto2"
+  },
+  {
+    "id": "desafio_incremento",
+    "tipo": "atualizacao_variavel",
+    "titulo": "Sobrecarga de Sistema - Nível 2.3",
+    "dica": "--- CONTROLE DE PRESSÃO ---\nA variável 'pressao' atual é 50.\n\nPara liberar a trava da sala, você deve\n somar 10 ao valor atual de 'pressao'.",
+    "instrucao_terminal": "Desafio: CONTROLE DE PRESSÃO",
+    "resposta_correta": "pressao=pressao+10"
+  }
+]

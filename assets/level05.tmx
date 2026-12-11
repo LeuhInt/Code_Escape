@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="25" height="20" tilewidth="32" tileheight="32" infinite="0" nextlayerid="13" nextobjectid="73">
+ <tileset firstgid="1" name="back" tilewidth="800" tileheight="640" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="tileset/pirate/3 Background/back.png" width="800" height="640"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="2" name="ground" tilewidth="320" tileheight="320" tilecount="69" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="tileset/pirate/1 Tiles/BayTile_01.png" width="32" height="32"/>
+  </tile>
+  <tile id="1">
+   <image source="tileset/pirate/1 Tiles/BayTile_02.png" width="32" height="32"/>
+  </tile>
+  <tile id="2">
+   <image source="tileset/pirate/1 Tiles/BayTile_03.png" width="32" height="32"/>
+  </tile>
+  <tile id="3">
+   <image source="tileset/pirate/1 Tiles/BayTile_04.png" width="32" height="32"/>
+  </tile>
+  <tile id="4">
+   <image source="tileset/pirate/1 Tiles/BayTile_05.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="5">
+   <image source="tileset/pirate/1 Tiles/BayTile_06.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="6">
+   <image source="tileset/pirate/1 Tiles/BayTile_07.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="7">
+   <image source="tileset/pirate/1 Tiles/BayTile_08.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="8">
+   <image source="tileset/pirate/1 Tiles/BayTile_09.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="9">
+   <image source="tileset/pirate/1 Tiles/BayTile_10.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="10">
+   <image source="tileset/pirate/1 Tiles/BayTile_11.png" width="32" height="32"/>
+  </tile>
+  <tile id="11">
+   <image source="tileset/pirate/1 Tiles/BayTile_12.png" width="32" height="32"/>
+  </tile>
+  <tile id="12">
+   <image source="tileset/pirate/1 Tiles/BayTile_13.png" width="32" height="32"/>
+  </tile>
+  <tile id="13">
+   <image source="tileset/pirate/1 Tiles/BayTile_14.png" width="32" height="32"/>
+  </tile>
+  <tile id="14">
+   <image source="tileset/pirate/1 Tiles/BayTile_15.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="15">
+   <image source="tileset/pirate/1 Tiles/BayTile_16.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="16">
+   <image source="tileset/pirate/1 Tiles/BayTile_17.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="17">
+   <image source="tileset/pirate/1 Tiles/BayTile_18.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="18">
+   <image source="tileset/pirate/1 Tiles/BayTile_19.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="19">
+   <image source="tileset/pirate/1 Tiles/BayTile_20.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="29"/>
+   </objectgroup>
+  </tile>
+  <tile id="20">
+   <image source="tileset/pirate/1 Tiles/BayTile_21.png" width="32" height="32"/>
+  </tile>
+  <tile id="21">
+   <image source="tileset/pirate/1 Tiles/BayTile_22.png" width="32" height="32"/>
+  </tile>
+  <tile id="22">
+   <image source="tileset/pirate/1 Tiles/BayTile_23.png" width="32" height="32"/>
+  </tile>
+  <tile id="23">
+   <image source="tileset/pirate/1 Tiles/BayTile_24.png" width="32" height="32"/>
+  </tile>
+  <tile id="24">
+   <image source="tileset/pirate/1 Tiles/BayTile_25.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="13"/>
+   </objectgroup>
+  </tile>
+  <tile id="25">
+   <image source="tileset/pirate/1 Tiles/BayTile_26.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="13"/>
+   </objectgroup>
+  </tile>
+  <tile id="26">
+   <image source="tileset/pirate/1 Tiles/BayTile_27.png" width="32" height="32"/>
+  </tile>
+  <tile id="27">
+   <image source="tileset/pirate/1 Tiles/BayTile_28.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="13"/>
+   </objectgroup>
+  </tile>
+  <tile id="28">
+   <image source="tileset/pirate/1 Tiles/BayTile_29.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="13"/>
+   </objectgroup>
+  </tile>
+  <tile id="29">
+   <image source="tileset/pirate/1 Tiles/BayTile_30.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="13"/>
+   </objectgroup>
+  </tile>
+  <tile id="30">
+   <image source="tileset/pirate/1 Tiles/BayTile_31.png" width="32" height="32"/>
+  </tile>
+  <tile id="31">
+   <image source="tileset/pirate/1 Tiles/BayTile_32.png" width="32" height="32"/>
+  </tile>
+  <tile id="32">
+   <image source="tileset/pirate/1 Tiles/BayTile_33.png" width="32" height="32"/>
+  </tile>
+  <tile id="33">
+   <image source="tileset/pirate/1 Tiles/BayTile_34.png" width="32" height="32"/>
+  </tile>
+  <tile id="34">
+   <image source="tileset/pirate/1 Tiles/BayTile_35.png" width="32" height="32"/>
+  </tile>
+  <tile id="35">
+   <image source="tileset/pirate/1 Tiles/BayTile_36.png" width="32" height="32"/>
+  </tile>
+  <tile id="36">
+   <image source="tileset/pirate/1 Tiles/BayTile_37.png" width="32" height="32"/>
+  </tile>
+  <tile id="37">
+   <image source="tileset/pirate/1 Tiles/BayTile_38.png" width="32" height="32"/>
+  </tile>
+  <tile id="38">
+   <image source="tileset/pirate/1 Tiles/BayTile_39.png" width="32" height="32"/>
+  </tile>
+  <tile id="39">
+   <image source="tileset/pirate/1 Tiles/BayTile_40.png" width="32" height="32"/>
+  </tile>
+  <tile id="40">
+   <image source="tileset/pirate/1 Tiles/BayTile_41.png" width="32" height="32"/>
+  </tile>
+  <tile id="41">
+   <image source="tileset/pirate/1 Tiles/BayTile_42.png" width="32" height="32"/>
+  </tile>
+  <tile id="42">
+   <image source="tileset/pirate/1 Tiles/BayTile_43.png" width="32" height="32"/>
+  </tile>
+  <tile id="43">
+   <image source="tileset/pirate/1 Tiles/BayTile_44.png" width="32" height="32"/>
+  </tile>
+  <tile id="44">
+   <image source="tileset/pirate/1 Tiles/BayTile_45.png" width="32" height="32"/>
+  </tile>
+  <tile id="45">
+   <image source="tileset/pirate/1 Tiles/BayTile_46.png" width="32" height="32"/>
+  </tile>
+  <tile id="46">
+   <image source="tileset/pirate/1 Tiles/BayTile_47.png" width="32" height="32"/>
+  </tile>
+  <tile id="47">
+   <image source="tileset/pirate/1 Tiles/BayTile_48.png" width="32" height="32"/>
+  </tile>
+  <tile id="48">
+   <image source="tileset/pirate/1 Tiles/BayTile_49.png" width="32" height="32"/>
+  </tile>
+  <tile id="49">
+   <image source="tileset/pirate/1 Tiles/BayTile_50.png" width="32" height="32"/>
+  </tile>
+  <tile id="50">
+   <image source="tileset/pirate/1 Tiles/BayTile_51.png" width="32" height="32"/>
+  </tile>
+  <tile id="51">
+   <image source="tileset/pirate/1 Tiles/BayTile_52.png" width="32" height="32"/>
+  </tile>
+  <tile id="52">
+   <image source="tileset/pirate/1 Tiles/BayTile_53.png" width="32" height="32"/>
+  </tile>
+  <tile id="53">
+   <image source="tileset/pirate/1 Tiles/BayTile_54.png" width="32" height="32"/>
+  </tile>
+  <tile id="54">
+   <image source="tileset/pirate/1 Tiles/BayTile_55.png" width="32" height="32"/>
+  </tile>
+  <tile id="55">
+   <image source="tileset/pirate/1 Tiles/BayTile_56.png" width="32" height="32"/>
+  </tile>
+  <tile id="56">
+   <image source="tileset/pirate/1 Tiles/BayTile_57.png" width="32" height="32"/>
+  </tile>
+  <tile id="57">
+   <image source="tileset/pirate/1 Tiles/BayTile_58.png" width="32" height="32"/>
+  </tile>
+  <tile id="58">
+   <image source="tileset/pirate/1 Tiles/BayTile_59.png" width="32" height="32"/>
+  </tile>
+  <tile id="59">
+   <image source="tileset/pirate/1 Tiles/BayTile_60.png" width="32" height="32"/>
+  </tile>
+  <tile id="60">
+   <image source="tileset/pirate/1 Tiles/Tileset.png" width="320" height="192"/>
+  </tile>
+  <tile id="61">
+   <image source="tileset/pirate/1 Tiles/WaterTiles.png" width="128" height="320"/>
+  </tile>
+  <tile id="69">
+   <image source="tileset/pirate/1 Tiles/BayTile_51 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="24"/>
+   </objectgroup>
+  </tile>
+  <tile id="70">
+   <image source="tileset/pirate/1 Tiles/BayTile_52 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="24"/>
+   </objectgroup>
+  </tile>
+  <tile id="71">
+   <image source="tileset/pirate/1 Tiles/BayTile_53 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="25"/>
+   </objectgroup>
+  </tile>
+  <tile id="72">
+   <image source="tileset/pirate/1 Tiles/BayTile_54 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="24"/>
+   </objectgroup>
+  </tile>
+  <tile id="73">
+   <image source="tileset/pirate/1 Tiles/BayTile_55 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="31" height="24"/>
+   </objectgroup>
+  </tile>
+  <tile id="74">
+   <image source="tileset/pirate/1 Tiles/BayTile_56 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="26"/>
+   </objectgroup>
+  </tile>
+  <tile id="75">
+   <image source="tileset/pirate/1 Tiles/BayTile_57 - Copy.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="24"/>
+   </objectgroup>
+  </tile>
+ </tileset>
+ <tileset firstgid="78" name="objects" tilewidth="224" tileheight="96" tilecount="42" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="tileset/pirate/3 Objects/1 Buildings/1.png" width="160" height="96"/>
+  </tile>
+  <tile id="1">
+   <image source="tileset/pirate/3 Objects/1 Buildings/2.png" width="160" height="96"/>
+  </tile>
+  <tile id="2">
+   <image source="tileset/pirate/3 Objects/1 Buildings/3.png" width="128" height="64"/>
+  </tile>
+  <tile id="3">
+   <image source="tileset/pirate/3 Objects/1 Buildings/4.png" width="128" height="64"/>
+  </tile>
+  <tile id="4">
+   <image source="tileset/pirate/3 Objects/1 Buildings/5.png" width="128" height="96"/>
+  </tile>
+  <tile id="5">
+   <image source="tileset/pirate/3 Objects/1 Buildings/6.png" width="96" height="64"/>
+  </tile>
+  <tile id="6">
+   <image source="tileset/pirate/3 Objects/1 Buildings/7.png" width="128" height="96"/>
+  </tile>
+  <tile id="7">
+   <image source="tileset/pirate/3 Objects/1 Buildings/8.png" width="224" height="96"/>
+  </tile>
+  <tile id="8">
+   <image source="tileset/pirate/3 Objects/2 Tower/1.png" width="64" height="32"/>
+  </tile>
+  <tile id="9">
+   <image source="tileset/pirate/3 Objects/2 Tower/2.png" width="64" height="32"/>
+  </tile>
+  <tile id="10">
+   <image source="tileset/pirate/3 Objects/2 Tower/3.png" width="64" height="32"/>
+  </tile>
+  <tile id="11">
+   <image source="tileset/pirate/3 Objects/2 Tower/4.png" width="64" height="32"/>
+  </tile>
+  <tile id="12">
+   <image source="tileset/pirate/3 Objects/2 Tower/5.png" width="64" height="32"/>
+  </tile>
+  <tile id="13">
+   <image source="tileset/pirate/3 Objects/2 Tower/6.png" width="64" height="32"/>
+  </tile>
+  <tile id="14">
+   <image source="tileset/pirate/3 Objects/2 Tower/7.png" width="64" height="32"/>
+  </tile>
+  <tile id="15">
+   <image source="tileset/pirate/3 Objects/2 Tower/8.png" width="64" height="32"/>
+  </tile>
+  <tile id="16">
+   <image source="tileset/pirate/3 Objects/2 Tower/9.png" width="64" height="32"/>
+  </tile>
+  <tile id="17">
+   <image source="tileset/pirate/3 Objects/3 Grass/1.png" width="14" height="9"/>
+  </tile>
+  <tile id="18">
+   <image source="tileset/pirate/3 Objects/3 Grass/2.png" width="29" height="9"/>
+  </tile>
+  <tile id="19">
+   <image source="tileset/pirate/3 Objects/3 Grass/3.png" width="28" height="13"/>
+  </tile>
+  <tile id="20">
+   <image source="tileset/pirate/3 Objects/3 Grass/4.png" width="29" height="13"/>
+  </tile>
+  <tile id="21">
+   <image source="tileset/pirate/3 Objects/3 Grass/5.png" width="26" height="20"/>
+  </tile>
+  <tile id="22">
+   <image source="tileset/pirate/3 Objects/3 Grass/6.png" width="40" height="27"/>
+  </tile>
+  <tile id="23">
+   <image source="tileset/pirate/3 Objects/3 Grass/7.png" width="44" height="29"/>
+  </tile>
+  <tile id="24">
+   <image source="tileset/pirate/3 Objects/3 Grass/8.png" width="57" height="32"/>
+  </tile>
+  <tile id="25">
+   <image source="tileset/pirate/3 Objects/4 Ladder/1.png" width="32" height="32"/>
+  </tile>
+  <tile id="26">
+   <image source="tileset/pirate/3 Objects/4 Ladder/2.png" width="32" height="32"/>
+  </tile>
+  <tile id="27">
+   <image source="tileset/pirate/3 Objects/4 Ladder/3.png" width="32" height="32"/>
+  </tile>
+  <tile id="28">
+   <image source="tileset/pirate/3 Objects/4 Ladder/4.png" width="32" height="32"/>
+  </tile>
+  <tile id="29">
+   <image source="tileset/pirate/3 Objects/4 Ladder/5.png" width="32" height="32"/>
+  </tile>
+  <tile id="30">
+   <image source="tileset/pirate/3 Objects/5 Details/1.png" width="18" height="18"/>
+  </tile>
+  <tile id="31">
+   <image source="tileset/pirate/3 Objects/5 Details/2.png" width="19" height="24"/>
+  </tile>
+  <tile id="32">
+   <image source="tileset/pirate/3 Objects/5 Details/3.png" width="25" height="24"/>
+  </tile>
+  <tile id="33">
+   <image source="tileset/pirate/3 Objects/5 Details/4.png" width="37" height="24"/>
+  </tile>
+  <tile id="34">
+   <image source="tileset/pirate/3 Objects/5 Details/5.png" width="50" height="30"/>
+  </tile>
+  <tile id="35">
+   <image source="tileset/pirate/3 Objects/5 Details/6.png" width="37" height="16"/>
+  </tile>
+  <tile id="36">
+   <image source="tileset/pirate/3 Objects/5 Details/7.png" width="49" height="16"/>
+  </tile>
+  <tile id="37">
+   <image source="tileset/pirate/3 Objects/5 Details/8.png" width="79" height="32"/>
+  </tile>
+  <tile id="38">
+   <image source="tileset/pirate/3 Objects/5 Details/9.png" width="46" height="30"/>
+  </tile>
+  <tile id="39">
+   <image source="tileset/pirate/3 Objects/5 Details/10.png" width="28" height="32"/>
+  </tile>
+  <tile id="40">
+   <image source="tileset/pirate/3 Objects/5 Details/11.png" width="16" height="15"/>
+  </tile>
+  <tile id="41">
+   <image source="tileset/pirate/3 Objects/5 Details/12.png" width="25" height="21"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="120" name="water" tilewidth="128" tileheight="64" tilecount="5" columns="1">
+  <image source="tileset/pirate/1 Tiles/WaterTiles.png" width="128" height="320"/>
+ </tileset>
+ <layer id="1" name="Back" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="10" name="water" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+120,0,0,120,0,120,0,120,0,0,120,0,0,0,120,0,0,120,120,0,0,120,0,0,0,
+122,122,0,0,0,122,0,0,122,0,0,0,122,0,0,122,0,0,122,0,122,122,0,0,0
+</data>
+ </layer>
+ <layer id="9" name="Ground" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,89,0,0,0,0,0,0,0,0,0,0,92,0,0,0,0,0,0,
+0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+27,27,27,27,27,27,30,90,0,0,0,0,0,0,0,0,0,0,93,0,30,30,30,30,30,
+0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,6,10,9,9,10,11,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,0,14,0,0,13,0,90,0,0,0,0,0,0,0,0,0,0,93,16,17,17,17,17,18,
+0,0,15,0,0,13,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+17,17,17,17,17,17,17,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,0,0,0,0,0,0,90,0,0,0,0,0,0,0,0,0,0,93,0,0,0,0,0,0,
+0,0,0,0,0,0,0,91,0,0,0,0,0,0,0,0,0,0,94,0,0,0,0,0,0,
+0,0,0,0,0,0,0,6,7,8,8,8,8,8,8,8,8,8,7,11,0,0,0,0,0,
+0,0,0,0,0,0,0,0,22,0,0,0,0,0,0,0,0,0,22,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,22,0,0,0,0,0,0,0,0,0,23,0,0,0,0,0,0,
+0,71,72,72,72,71,72,72,22,71,72,72,72,72,72,72,72,74,24,0,0,75,73,72,74,
+0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,35,0,0,0,0,0,0,0,0,0,35,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="12" name="inter" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,29,0,0,0,0,0,0,0,0,0,0,107,26,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,21,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,107,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,0,0,
+0,0,0,0,0,0,0,0,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="11" name="objects" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+115,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,0,0,0,
+0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,105,0,0,84,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,78,0,116,0,0,111,0,105,26,27,27,27,27,29,0,0,0,0,0,0,0,0,0,0,
+107,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,81,0,0,119,
+105,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+103,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,103,0,0,0,0,0,0,0,0,0,103,0,0,0,0,0,0,
+0,0,0,0,0,0,107,0,0,0,0,0,0,0,0,0,0,0,0,0,107,0,0,0,0,
+0,0,0,0,0,0,107,0,0,0,0,0,0,0,0,0,0,0,0,0,106,0,0,0,0,
+0,117,0,0,0,0,103,0,0,113,85,0,0,0,0,0,0,0,0,0,104,0,83,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="paredes">
+  <object id="49" x="1.66666" y="111.5" width="258.334" height="79.333"/>
+  <object id="50" x="286" y="204" width="193" height="211.512"/>
+  <object id="51" x="578.833" y="481.333" width="217.167" height="109.667"/>
+  <object id="52" x="671.5" y="419" width="125.5" height="92"/>
+  <object id="53" x="481.375" y="162.5" width="96.625" height="253.252"/>
+  <object id="55" x="606.5" y="110" width="191.875" height="111.833"/>
+  <object id="56" x="286" y="67" width="291" height="92.5"/>
+  <object id="57" x="2" y="2.5" width="797" height="61.7583"/>
+  <object id="58" x="606.333" y="289.667" width="191.333" height="126.167"/>
+  <object id="67" x="225.5" y="193.5" width="33.3333" height="93.3337"/>
+  <object id="68" x="31" y="256.333" width="192" height="30.667"/>
+  <object id="69" x="2" y="354" width="256.667" height="58.667"/>
+  <object id="70" x="2.33317" y="415.333" width="32.667" height="155.334"/>
+  <object id="71" x="224.333" y="480.333" width="351.334" height="32.0007"/>
+  <object id="72" x="33.9998" y="410" width="154.667" height="92.0007"/>
+ </objectgroup>
+ <objectgroup id="7" name="objetos">
+  <object id="61" name="player" x="421.622" y="415.226">
+   <point/>
+  </object>
+  <object id="62" name="computer" x="80.7403" y="504.244">
+   <point/>
+  </object>
+  <object id="63" name="door" x="112.054" y="30.6011">
+   <point/>
+  </object>
+  <object id="64" name="note" x="715.959" y="28.0406">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

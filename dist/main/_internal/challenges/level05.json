@@ -1,0 +1,26 @@
+[
+  {
+    "id": "desafio_criacao_lista",
+    "tipo": "lista_base",
+    "titulo": "Inventário de Sobrevivência - Nível 5.1",
+    "dica": "--- BANCO DE DADOS ---\nCrie uma lista chamada 'itens'\n contendo os números 1, 2 e 3.",
+    "instrucao_terminal": "Desafio: BANCO DE DADOS",
+    "resposta_correta": "itens=[1,2,3]"
+  },
+  {
+    "id": "desafio_append_lista",
+    "tipo": "metodo_append",
+    "titulo": "Registro de Novo Log - Nível 5.2",
+    "dica": "--- ATUALIZAR INVENTÁRIO ---\nPara adicionar a palavra \"chave\" \nao final da lista 'inventario',\n use o método append.",
+    "instrucao_terminal": "Desafio: ATUALIZAR INVENTÁRIO",
+    "resposta_correta": "inventario.append(\"chave\")"
+  },
+  {
+    "id": "desafio_tamanho_lista",
+    "tipo": "funcao_len",
+    "titulo": "Medidor de Dados - Nível 5.3",
+    "dica": "--- CHECAGEM DE CAPACIDADE ---\nGuarde na variável 'total' \no tamanho da lista 'dados'\n usando a função len().",
+    "instrucao_terminal": "Desafio: CHECAGEM DE CAPACIDADE",
+    "resposta_correta": "total=len(dados)"
+  }
+]

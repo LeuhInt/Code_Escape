@@ -1,0 +1,26 @@
+[
+ {
+ "id": "desafio_while_contagem",
+ "tipo": "laco_while",
+ "titulo": "Contador de Decolagem - Nível 4.1",
+ "dica": "--- CONTAGEM REGRESSIVA ---\nPara decrementar o contador em um laço while:\n\nEscreva a atualização que diminui\n 1 da variável 'contador'.",
+ "instrucao_terminal": "Desafio: CONTAGEM REGRESSIVA",
+ "resposta_correta": "contador=contador-1"
+ },
+ {
+    "id": "desafio_for_range",
+    "tipo": "laco_for",
+    "titulo": "Sequência de Execução - Nível 4.2",
+    "dica": "--- LOOP DE REPETIÇÃO ---\nCrie um laço 'for' que repete uma variável 'i'\n num alcance (range) de 5 vezes.",
+    "instrucao_terminal": "Desafio: LOOP DE REPETIÇÃO",
+    "resposta_correta": "foriinrange(5):"
+  },
+  {
+    "id": "desafio_soma_loop",
+    "tipo": "acumulador",
+    "titulo": "Acumulador de Dados - Nível 4.3",
+    "dica": "--- PROCESSAMENTO EM LOTE ---\nDentro do loop, adicione o valor\n de 'item' à variável 'total'.",
+    "instrucao_terminal": "Desafio: PROCESSAMENTO EM LOTE",
+    "resposta_correta": "total=total+item"
+  }
+]

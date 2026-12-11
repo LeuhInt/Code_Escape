@@ -1,0 +1,1181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="25" height="20" tilewidth="32" tileheight="32" infinite="0" nextlayerid="10" nextobjectid="68">
+ <tileset firstgid="1" name="industrial" tilewidth="384" tileheight="64" tilecount="141" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="tileset/industrial/3 Objects/Flag.png" width="32" height="64"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0.740312" y="-1.77636e-15" width="30.3528" height="62.3096"/>
+    <object id="3" x="0" y="0" width="32" height="62"/>
+   </objectgroup>
+  </tile>
+  <tile id="1">
+   <image source="tileset/industrial/3 Objects/0.png" width="32" height="36"/>
+  </tile>
+  <tile id="2">
+   <image source="tileset/industrial/3 Objects/9.png" width="32" height="36"/>
+   <objectgroup draworder="index" id="2">
+    <object id="10" x="24.5556" y="29.0988" width="15" height="24" rotation="180"/>
+   </objectgroup>
+  </tile>
+  <tile id="3">
+   <image source="tileset/industrial/3 Objects/8.png" width="32" height="36"/>
+  </tile>
+  <tile id="4">
+   <image source="tileset/industrial/3 Objects/7.png" width="32" height="36"/>
+  </tile>
+  <tile id="5">
+   <image source="tileset/industrial/3 Objects/6.png" width="32" height="36"/>
+  </tile>
+  <tile id="6">
+   <image source="tileset/industrial/3 Objects/5.png" width="32" height="36"/>
+  </tile>
+  <tile id="7">
+   <image source="tileset/industrial/3 Objects/4.png" width="32" height="36"/>
+  </tile>
+  <tile id="8">
+   <image source="tileset/industrial/3 Objects/3.png" width="32" height="36"/>
+  </tile>
+  <tile id="9">
+   <image source="tileset/industrial/3 Objects/2.png" width="32" height="36"/>
+  </tile>
+  <tile id="10">
+   <image source="tileset/industrial/3 Objects/1.png" width="32" height="36"/>
+  </tile>
+  <tile id="11" x="9" y="0" width="32" height="36">
+   <image source="tileset/industrial/3 Objects/Bucket.png" width="32" height="36"/>
+  </tile>
+  <tile id="12">
+   <image source="tileset/industrial/3 Objects/Mop.png" width="32" height="36"/>
+  </tile>
+  <tile id="13">
+   <image source="tileset/industrial/3 Objects/Bench.png" width="32" height="36"/>
+  </tile>
+  <tile id="14">
+   <image source="tileset/industrial/3 Objects/Fire-extinguisher3.png" width="32" height="36"/>
+  </tile>
+  <tile id="15">
+   <image source="tileset/industrial/3 Objects/Fire-extinguisher2.png" width="32" height="36"/>
+  </tile>
+  <tile id="16">
+   <image source="tileset/industrial/3 Objects/Fire-extinguisher1.png" width="32" height="36"/>
+  </tile>
+  <tile id="17">
+   <image source="tileset/industrial/3 Objects/Locker4.png" width="32" height="36"/>
+  </tile>
+  <tile id="18">
+   <image source="tileset/industrial/3 Objects/Locker3.png" width="32" height="32"/>
+  </tile>
+  <tile id="19">
+   <image source="tileset/industrial/3 Objects/Locker2.png" width="32" height="32"/>
+  </tile>
+  <tile id="20">
+   <image source="tileset/industrial/3 Objects/Locker1.png" width="32" height="32"/>
+  </tile>
+  <tile id="21">
+   <image source="tileset/industrial/3 Objects/Board3.png" width="32" height="32"/>
+  </tile>
+  <tile id="22">
+   <image source="tileset/industrial/3 Objects/Board2.png" width="32" height="32"/>
+  </tile>
+  <tile id="23">
+   <image source="tileset/industrial/3 Objects/Board1.png" width="32" height="32"/>
+  </tile>
+  <tile id="24">
+   <image source="tileset/industrial/3 Objects/Pointer2.png" width="32" height="32"/>
+  </tile>
+  <tile id="25">
+   <image source="tileset/industrial/3 Objects/Pointer1.png" width="32" height="32"/>
+  </tile>
+  <tile id="26">
+   <image source="tileset/industrial/3 Objects/Fence3.png" width="32" height="32"/>
+  </tile>
+  <tile id="27">
+   <image source="tileset/industrial/3 Objects/Fence2.png" width="32" height="32"/>
+  </tile>
+  <tile id="28">
+   <image source="tileset/industrial/3 Objects/Fence1.png" width="32" height="32"/>
+  </tile>
+  <tile id="29">
+   <image source="tileset/industrial/3 Objects/Box8.png" width="32" height="32"/>
+  </tile>
+  <tile id="30">
+   <image source="tileset/industrial/3 Objects/Box7.png" width="32" height="32"/>
+  </tile>
+  <tile id="31">
+   <image source="tileset/industrial/3 Objects/Box6.png" width="32" height="32"/>
+  </tile>
+  <tile id="32">
+   <image source="tileset/industrial/3 Objects/Box5.png" width="32" height="32"/>
+  </tile>
+  <tile id="33">
+   <image source="tileset/industrial/3 Objects/Box4.png" width="32" height="32"/>
+  </tile>
+  <tile id="34">
+   <image source="tileset/industrial/3 Objects/Box3.png" width="32" height="32"/>
+  </tile>
+  <tile id="35">
+   <image source="tileset/industrial/3 Objects/Box2.png" width="32" height="32"/>
+  </tile>
+  <tile id="36">
+   <image source="tileset/industrial/3 Objects/Box1.png" width="32" height="32"/>
+  </tile>
+  <tile id="37">
+   <image source="tileset/industrial/3 Objects/Ladder3.png" width="32" height="32"/>
+  </tile>
+  <tile id="38">
+   <image source="tileset/industrial/3 Objects/Ladder2.png" width="32" height="32"/>
+  </tile>
+  <tile id="39">
+   <image source="tileset/industrial/3 Objects/Ladder1.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="24" height="32"/>
+    <object id="2" x="0" y="0" width="24" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="40">
+   <image source="tileset/industrial/3 Objects/Barrel4.png" width="18" height="26"/>
+  </tile>
+  <tile id="41">
+   <image source="tileset/industrial/3 Objects/Barrel3.png" width="18" height="26"/>
+  </tile>
+  <tile id="42">
+   <image source="tileset/industrial/3 Objects/Barrel1.png" width="18" height="26"/>
+  </tile>
+  <tile id="43">
+   <image source="tileset/industrial/3 Objects/Barrel2.png" width="18" height="26"/>
+  </tile>
+  <tile id="44">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_04.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="45">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_05.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="46">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_06.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="47">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_07.png" width="32" height="32"/>
+  </tile>
+  <tile id="48">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_08.png" width="32" height="32"/>
+  </tile>
+  <tile id="49">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_09.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="50">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_10.png" width="32" height="32"/>
+  </tile>
+  <tile id="51">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_11.png" width="32" height="32"/>
+  </tile>
+  <tile id="52">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_12.png" width="32" height="32"/>
+  </tile>
+  <tile id="53">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_13.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="54">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_14.png" width="32" height="32"/>
+  </tile>
+  <tile id="55">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_15.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="56">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_16.png" width="32" height="32"/>
+  </tile>
+  <tile id="57">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_17.png" width="32" height="32"/>
+  </tile>
+  <tile id="58">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_18.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="59" type="r">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_19.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0.616927" y="-0.123385" width="30.723" height="32.2036"/>
+   </objectgroup>
+  </tile>
+  <tile id="60">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_20.png" width="32" height="32"/>
+  </tile>
+  <tile id="61">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_21.png" width="32" height="32"/>
+  </tile>
+  <tile id="62">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_22.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="63">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_23.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="64">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_24.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="65">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_25.png" width="32" height="32"/>
+  </tile>
+  <tile id="66">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_26.png" width="32" height="32"/>
+  </tile>
+  <tile id="67">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_27.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="68">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_28.png" width="32" height="32"/>
+  </tile>
+  <tile id="69">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_29.png" width="32" height="32"/>
+  </tile>
+  <tile id="70">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_30.png" width="32" height="32"/>
+  </tile>
+  <tile id="71">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_31.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="72">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_32.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="73">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_33.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="74">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_34.png" width="32" height="32"/>
+  </tile>
+  <tile id="75">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_35.png" width="32" height="32"/>
+  </tile>
+  <tile id="76">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_36.png" width="32" height="32"/>
+  </tile>
+  <tile id="77">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_37.png" width="32" height="32"/>
+  </tile>
+  <tile id="78">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_38.png" width="32" height="32"/>
+  </tile>
+  <tile id="79">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_39.png" width="32" height="32"/>
+  </tile>
+  <tile id="80">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_40.png" width="32" height="32"/>
+  </tile>
+  <tile id="81">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_41.png" width="32" height="32"/>
+  </tile>
+  <tile id="82">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_42.png" width="32" height="32"/>
+  </tile>
+  <tile id="83">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_43.png" width="32" height="32"/>
+  </tile>
+  <tile id="84">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_44.png" width="32" height="32"/>
+  </tile>
+  <tile id="85">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_45.png" width="32" height="32"/>
+  </tile>
+  <tile id="86">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_46.png" width="32" height="32"/>
+  </tile>
+  <tile id="87">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_47.png" width="32" height="32"/>
+  </tile>
+  <tile id="88">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_48.png" width="32" height="32"/>
+  </tile>
+  <tile id="89">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_49.png" width="32" height="32"/>
+  </tile>
+  <tile id="90">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_50.png" width="32" height="32"/>
+  </tile>
+  <tile id="91">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_51.png" width="32" height="32"/>
+  </tile>
+  <tile id="92">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_52.png" width="32" height="32"/>
+  </tile>
+  <tile id="93">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_53.png" width="32" height="32"/>
+  </tile>
+  <tile id="94">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_54.png" width="32" height="32"/>
+  </tile>
+  <tile id="95">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_55.png" width="32" height="32"/>
+  </tile>
+  <tile id="96">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_56.png" width="32" height="32"/>
+  </tile>
+  <tile id="97">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_57.png" width="32" height="32"/>
+  </tile>
+  <tile id="98">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_58.png" width="32" height="32"/>
+  </tile>
+  <tile id="99">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_59.png" width="32" height="32"/>
+  </tile>
+  <tile id="100">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_60.png" width="32" height="32"/>
+  </tile>
+  <tile id="101">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_61.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="30" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="102">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_62.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="32"/>
+   </objectgroup>
+  </tile>
+  <tile id="103">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_63.png" width="32" height="32"/>
+  </tile>
+  <tile id="104">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_64.png" width="32" height="32"/>
+  </tile>
+  <tile id="105">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_65.png" width="32" height="32"/>
+  </tile>
+  <tile id="106">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_66.png" width="32" height="32"/>
+  </tile>
+  <tile id="107">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_67.png" width="32" height="32"/>
+  </tile>
+  <tile id="108">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_68.png" width="32" height="32"/>
+  </tile>
+  <tile id="109">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_69.png" width="32" height="32"/>
+  </tile>
+  <tile id="110">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_70.png" width="32" height="32"/>
+  </tile>
+  <tile id="111">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_71.png" width="32" height="32"/>
+  </tile>
+  <tile id="112">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_72.png" width="32" height="32"/>
+  </tile>
+  <tile id="113">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_73.png" width="32" height="32"/>
+  </tile>
+  <tile id="114">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_74.png" width="32" height="32"/>
+  </tile>
+  <tile id="115">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_75.png" width="32" height="32"/>
+  </tile>
+  <tile id="116">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_76.png" width="32" height="32"/>
+  </tile>
+  <tile id="117">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_77.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="118">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_78.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="119">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_79.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="120">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_80.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="121">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_81.png" width="32" height="32"/>
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="122">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_01.png" width="32" height="32"/>
+  </tile>
+  <tile id="123">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_02.png" width="32" height="32"/>
+  </tile>
+  <tile id="124">
+   <image source="tileset/industrial/1 Tiles/IndustrialTile_03.png" width="32" height="32"/>
+  </tile>
+  <tile id="125">
+   <image source="tileset/industrial/4 Animated objects/Transporter3.png" width="128" height="32"/>
+  </tile>
+  <tile id="126">
+   <image source="tileset/industrial/4 Animated objects/Transporter2.png" width="128" height="32"/>
+  </tile>
+  <tile id="127">
+   <image source="tileset/industrial/4 Animated objects/Transporter1.png" width="128" height="32"/>
+  </tile>
+  <tile id="128">
+   <image source="tileset/industrial/4 Animated objects/Chest.png" width="256" height="32"/>
+  </tile>
+  <tile id="129">
+   <image source="tileset/industrial/4 Animated objects/Entry.png" width="256" height="64"/>
+  </tile>
+  <tile id="130">
+   <image source="tileset/industrial/4 Animated objects/Hammer.png" width="256" height="64"/>
+   <animation>
+    <frame tileid="130" duration="150"/>
+   </animation>
+  </tile>
+  <tile id="131">
+   <image source="tileset/industrial/4 Animated objects/Card.png" width="192" height="24"/>
+  </tile>
+  <tile id="132">
+   <image source="tileset/industrial/4 Animated objects/Money.png" width="144" height="24"/>
+  </tile>
+  <tile id="133">
+   <image source="tileset/industrial/4 Animated objects/Platform.png" width="256" height="32"/>
+  </tile>
+  <tile id="134">
+   <image source="tileset/industrial/4 Animated objects/Screen2.png" width="128" height="42"/>
+  </tile>
+  <tile id="135">
+   <image source="tileset/industrial/4 Animated objects/Screen1.png" width="128" height="32"/>
+  </tile>
+  <tile id="136">
+   <image source="tileset/industrial/4 Animated objects/Transporter.png" width="384" height="32"/>
+  </tile>
+  <tile id="137">
+   <image source="tileset/industrial/3 Objects/Ladder2 - Copy.png" width="32" height="32"/>
+  </tile>
+  <tile id="138">
+   <image source="tileset/industrial/3 Objects/Ladder3 - Copy.png" width="32" height="32"/>
+  </tile>
+  <tile id="139">
+   <image source="tileset/industrial/3 Objects/Mop - Copy.png" width="32" height="36"/>
+  </tile>
+  <tile id="140">
+   <image source="tileset/industrial/3 Objects/Box3 - Copy.png" width="32" height="32"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="142" name="zone" tilewidth="175" tileheight="190" tilecount="151" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="tileset/zone/1 Tiles/Tile_92.png" width="32" height="32"/>
+  </tile>
+  <tile id="1">
+   <image source="tileset/zone/1 Tiles/Tile_93.png" width="32" height="32"/>
+  </tile>
+  <tile id="2">
+   <image source="tileset/zone/1 Tiles/Tile_94.png" width="32" height="32"/>
+  </tile>
+  <tile id="3">
+   <image source="tileset/zone/1 Tiles/Tile_95.png" width="32" height="32"/>
+  </tile>
+  <tile id="4">
+   <image source="tileset/zone/1 Tiles/Tile_96.png" width="32" height="32"/>
+  </tile>
+  <tile id="5">
+   <image source="tileset/zone/1 Tiles/Tile_01.png" width="32" height="32"/>
+  </tile>
+  <tile id="6">
+   <image source="tileset/zone/1 Tiles/Tile_02.png" width="32" height="32"/>
+  </tile>
+  <tile id="7">
+   <image source="tileset/zone/1 Tiles/Tile_03.png" width="32" height="32"/>
+  </tile>
+  <tile id="8">
+   <image source="tileset/zone/1 Tiles/Tile_04.png" width="32" height="32"/>
+  </tile>
+  <tile id="9">
+   <image source="tileset/zone/1 Tiles/Tile_05.png" width="32" height="32"/>
+  </tile>
+  <tile id="10">
+   <image source="tileset/zone/1 Tiles/Tile_06.png" width="32" height="32"/>
+  </tile>
+  <tile id="11">
+   <image source="tileset/zone/1 Tiles/Tile_07.png" width="32" height="32"/>
+  </tile>
+  <tile id="12">
+   <image source="tileset/zone/1 Tiles/Tile_08.png" width="32" height="32"/>
+  </tile>
+  <tile id="13">
+   <image source="tileset/zone/1 Tiles/Tile_09.png" width="32" height="32"/>
+  </tile>
+  <tile id="14">
+   <image source="tileset/zone/1 Tiles/Tile_10.png" width="32" height="32"/>
+  </tile>
+  <tile id="15">
+   <image source="tileset/zone/1 Tiles/Tile_11.png" width="32" height="32"/>
+  </tile>
+  <tile id="16">
+   <image source="tileset/zone/1 Tiles/Tile_12.png" width="32" height="32"/>
+  </tile>
+  <tile id="17">
+   <image source="tileset/zone/1 Tiles/Tile_13.png" width="32" height="32"/>
+  </tile>
+  <tile id="18">
+   <image source="tileset/zone/1 Tiles/Tile_14.png" width="32" height="32"/>
+  </tile>
+  <tile id="19">
+   <image source="tileset/zone/1 Tiles/Tile_15.png" width="32" height="32"/>
+  </tile>
+  <tile id="20">
+   <image source="tileset/zone/1 Tiles/Tile_16.png" width="32" height="32"/>
+  </tile>
+  <tile id="21">
+   <image source="tileset/zone/1 Tiles/Tile_17.png" width="32" height="32"/>
+  </tile>
+  <tile id="22">
+   <image source="tileset/zone/1 Tiles/Tile_18.png" width="32" height="32"/>
+  </tile>
+  <tile id="23">
+   <image source="tileset/zone/1 Tiles/Tile_19.png" width="32" height="32"/>
+  </tile>
+  <tile id="24">
+   <image source="tileset/zone/1 Tiles/Tile_20.png" width="32" height="32"/>
+  </tile>
+  <tile id="25">
+   <image source="tileset/zone/1 Tiles/Tile_21.png" width="32" height="32"/>
+  </tile>
+  <tile id="26">
+   <image source="tileset/zone/1 Tiles/Tile_22.png" width="32" height="32"/>
+  </tile>
+  <tile id="27">
+   <image source="tileset/zone/1 Tiles/Tile_23.png" width="32" height="32"/>
+  </tile>
+  <tile id="28">
+   <image source="tileset/zone/1 Tiles/Tile_24.png" width="32" height="32"/>
+  </tile>
+  <tile id="29">
+   <image source="tileset/zone/1 Tiles/Tile_25.png" width="32" height="32"/>
+  </tile>
+  <tile id="30">
+   <image source="tileset/zone/1 Tiles/Tile_26.png" width="32" height="32"/>
+  </tile>
+  <tile id="31">
+   <image source="tileset/zone/1 Tiles/Tile_27.png" width="32" height="32"/>
+  </tile>
+  <tile id="32">
+   <image source="tileset/zone/1 Tiles/Tile_28.png" width="32" height="32"/>
+  </tile>
+  <tile id="33">
+   <image source="tileset/zone/1 Tiles/Tile_29.png" width="32" height="32"/>
+  </tile>
+  <tile id="34">
+   <image source="tileset/zone/1 Tiles/Tile_30.png" width="32" height="32"/>
+  </tile>
+  <tile id="35">
+   <image source="tileset/zone/1 Tiles/Tile_31.png" width="32" height="32"/>
+  </tile>
+  <tile id="36">
+   <image source="tileset/zone/1 Tiles/Tile_32.png" width="32" height="32"/>
+  </tile>
+  <tile id="37">
+   <image source="tileset/zone/1 Tiles/Tile_33.png" width="32" height="32"/>
+  </tile>
+  <tile id="38">
+   <image source="tileset/zone/1 Tiles/Tile_34.png" width="32" height="32"/>
+  </tile>
+  <tile id="39">
+   <image source="tileset/zone/1 Tiles/Tile_35.png" width="32" height="32"/>
+  </tile>
+  <tile id="40">
+   <image source="tileset/zone/1 Tiles/Tile_36.png" width="32" height="32"/>
+  </tile>
+  <tile id="41">
+   <image source="tileset/zone/1 Tiles/Tile_37.png" width="32" height="32"/>
+  </tile>
+  <tile id="42">
+   <image source="tileset/zone/1 Tiles/Tile_38.png" width="32" height="32"/>
+  </tile>
+  <tile id="43">
+   <image source="tileset/zone/1 Tiles/Tile_39.png" width="32" height="32"/>
+  </tile>
+  <tile id="44">
+   <image source="tileset/zone/1 Tiles/Tile_40.png" width="32" height="32"/>
+  </tile>
+  <tile id="45">
+   <image source="tileset/zone/1 Tiles/Tile_41.png" width="32" height="32"/>
+  </tile>
+  <tile id="46">
+   <image source="tileset/zone/1 Tiles/Tile_42.png" width="32" height="32"/>
+  </tile>
+  <tile id="47">
+   <image source="tileset/zone/1 Tiles/Tile_43.png" width="32" height="32"/>
+  </tile>
+  <tile id="48">
+   <image source="tileset/zone/1 Tiles/Tile_44.png" width="32" height="32"/>
+  </tile>
+  <tile id="49">
+   <image source="tileset/zone/1 Tiles/Tile_45.png" width="32" height="32"/>
+  </tile>
+  <tile id="50">
+   <image source="tileset/zone/1 Tiles/Tile_46.png" width="32" height="32"/>
+  </tile>
+  <tile id="51">
+   <image source="tileset/zone/1 Tiles/Tile_47.png" width="32" height="32"/>
+  </tile>
+  <tile id="52">
+   <image source="tileset/zone/1 Tiles/Tile_48.png" width="32" height="32"/>
+  </tile>
+  <tile id="53">
+   <image source="tileset/zone/1 Tiles/Tile_49.png" width="32" height="32"/>
+  </tile>
+  <tile id="54">
+   <image source="tileset/zone/1 Tiles/Tile_50.png" width="32" height="32"/>
+  </tile>
+  <tile id="55">
+   <image source="tileset/zone/1 Tiles/Tile_51.png" width="32" height="32"/>
+  </tile>
+  <tile id="56">
+   <image source="tileset/zone/1 Tiles/Tile_52.png" width="32" height="32"/>
+  </tile>
+  <tile id="57">
+   <image source="tileset/zone/1 Tiles/Tile_53.png" width="32" height="32"/>
+  </tile>
+  <tile id="58">
+   <image source="tileset/zone/1 Tiles/Tile_54.png" width="32" height="32"/>
+  </tile>
+  <tile id="59">
+   <image source="tileset/zone/1 Tiles/Tile_55.png" width="32" height="32"/>
+  </tile>
+  <tile id="60">
+   <image source="tileset/zone/1 Tiles/Tile_56.png" width="32" height="32"/>
+  </tile>
+  <tile id="61">
+   <image source="tileset/zone/1 Tiles/Tile_57.png" width="32" height="32"/>
+  </tile>
+  <tile id="62">
+   <image source="tileset/zone/1 Tiles/Tile_58.png" width="32" height="32"/>
+  </tile>
+  <tile id="63">
+   <image source="tileset/zone/1 Tiles/Tile_59.png" width="32" height="32"/>
+  </tile>
+  <tile id="64">
+   <image source="tileset/zone/1 Tiles/Tile_60.png" width="32" height="32"/>
+  </tile>
+  <tile id="65">
+   <image source="tileset/zone/1 Tiles/Tile_61.png" width="32" height="32"/>
+  </tile>
+  <tile id="66">
+   <image source="tileset/zone/1 Tiles/Tile_62.png" width="32" height="32"/>
+  </tile>
+  <tile id="67">
+   <image source="tileset/zone/1 Tiles/Tile_63.png" width="32" height="32"/>
+  </tile>
+  <tile id="68">
+   <image source="tileset/zone/1 Tiles/Tile_64.png" width="32" height="32"/>
+  </tile>
+  <tile id="69">
+   <image source="tileset/zone/1 Tiles/Tile_65.png" width="32" height="32"/>
+  </tile>
+  <tile id="70">
+   <image source="tileset/zone/1 Tiles/Tile_66.png" width="32" height="32"/>
+  </tile>
+  <tile id="71">
+   <image source="tileset/zone/1 Tiles/Tile_67.png" width="32" height="32"/>
+  </tile>
+  <tile id="72">
+   <image source="tileset/zone/1 Tiles/Tile_68.png" width="32" height="32"/>
+  </tile>
+  <tile id="73">
+   <image source="tileset/zone/1 Tiles/Tile_69.png" width="32" height="32"/>
+  </tile>
+  <tile id="74">
+   <image source="tileset/zone/1 Tiles/Tile_70.png" width="32" height="32"/>
+  </tile>
+  <tile id="75">
+   <image source="tileset/zone/1 Tiles/Tile_71.png" width="32" height="32"/>
+  </tile>
+  <tile id="76">
+   <image source="tileset/zone/1 Tiles/Tile_72.png" width="32" height="32"/>
+  </tile>
+  <tile id="77">
+   <image source="tileset/zone/1 Tiles/Tile_73.png" width="32" height="32"/>
+  </tile>
+  <tile id="78">
+   <image source="tileset/zone/1 Tiles/Tile_74.png" width="32" height="32"/>
+  </tile>
+  <tile id="79">
+   <image source="tileset/zone/1 Tiles/Tile_75.png" width="32" height="32"/>
+  </tile>
+  <tile id="80">
+   <image source="tileset/zone/1 Tiles/Tile_76.png" width="32" height="32"/>
+  </tile>
+  <tile id="81">
+   <image source="tileset/zone/1 Tiles/Tile_77.png" width="32" height="32"/>
+  </tile>
+  <tile id="82">
+   <image source="tileset/zone/1 Tiles/Tile_78.png" width="32" height="32"/>
+  </tile>
+  <tile id="83">
+   <image source="tileset/zone/1 Tiles/Tile_79.png" width="32" height="32"/>
+  </tile>
+  <tile id="84">
+   <image source="tileset/zone/1 Tiles/Tile_80.png" width="32" height="32"/>
+  </tile>
+  <tile id="85">
+   <image source="tileset/zone/1 Tiles/Tile_81.png" width="32" height="32"/>
+  </tile>
+  <tile id="86">
+   <image source="tileset/zone/1 Tiles/Tile_82.png" width="32" height="32"/>
+  </tile>
+  <tile id="87">
+   <image source="tileset/zone/1 Tiles/Tile_83.png" width="32" height="32"/>
+  </tile>
+  <tile id="88">
+   <image source="tileset/zone/1 Tiles/Tile_84.png" width="32" height="32"/>
+  </tile>
+  <tile id="89">
+   <image source="tileset/zone/1 Tiles/Tile_85.png" width="32" height="32"/>
+  </tile>
+  <tile id="90">
+   <image source="tileset/zone/1 Tiles/Tile_86.png" width="32" height="32"/>
+  </tile>
+  <tile id="91">
+   <image source="tileset/zone/1 Tiles/Tile_87.png" width="32" height="32"/>
+  </tile>
+  <tile id="92">
+   <image source="tileset/zone/1 Tiles/Tile_88.png" width="32" height="32"/>
+  </tile>
+  <tile id="93">
+   <image source="tileset/zone/1 Tiles/Tile_89.png" width="32" height="32"/>
+  </tile>
+  <tile id="94">
+   <image source="tileset/zone/1 Tiles/Tile_90.png" width="32" height="32"/>
+  </tile>
+  <tile id="95">
+   <image source="tileset/zone/1 Tiles/Tile_91.png" width="32" height="32"/>
+  </tile>
+  <tile id="96">
+   <image source="tileset/zone/3 Objects/Benches/4.png" width="48" height="10"/>
+  </tile>
+  <tile id="97">
+   <image source="tileset/zone/3 Objects/Benches/3.png" width="45" height="10"/>
+  </tile>
+  <tile id="98">
+   <image source="tileset/zone/3 Objects/Benches/2.png" width="48" height="22"/>
+  </tile>
+  <tile id="99">
+   <image source="tileset/zone/3 Objects/Benches/1.png" width="45" height="22"/>
+  </tile>
+  <tile id="100">
+   <image source="tileset/zone/3 Objects/Bushes/20.png" width="30" height="19"/>
+  </tile>
+  <tile id="101">
+   <image source="tileset/zone/3 Objects/Bushes/19.png" width="43" height="22"/>
+  </tile>
+  <tile id="102">
+   <image source="tileset/zone/3 Objects/Bushes/18.png" width="41" height="24"/>
+  </tile>
+  <tile id="103">
+   <image source="tileset/zone/3 Objects/Bushes/17.png" width="50" height="25"/>
+  </tile>
+  <tile id="104">
+   <image source="tileset/zone/3 Objects/Bushes/16.png" width="22" height="10"/>
+  </tile>
+  <tile id="105">
+   <image source="tileset/zone/3 Objects/Bushes/15.png" width="38" height="13"/>
+  </tile>
+  <tile id="106">
+   <image source="tileset/zone/3 Objects/Bushes/14.png" width="40" height="16"/>
+  </tile>
+  <tile id="107">
+   <image source="tileset/zone/3 Objects/Bushes/13.png" width="40" height="17"/>
+  </tile>
+  <tile id="108">
+   <image source="tileset/zone/3 Objects/Bushes/12.png" width="32" height="16"/>
+  </tile>
+  <tile id="109">
+   <image source="tileset/zone/3 Objects/Bushes/11.png" width="32" height="16"/>
+  </tile>
+  <tile id="110">
+   <image source="tileset/zone/3 Objects/Bushes/10.png" width="32" height="16"/>
+  </tile>
+  <tile id="111">
+   <image source="tileset/zone/3 Objects/Bushes/9.png" width="32" height="16"/>
+  </tile>
+  <tile id="112">
+   <image source="tileset/zone/3 Objects/Bushes/8.png" width="32" height="25"/>
+  </tile>
+  <tile id="113">
+   <image source="tileset/zone/3 Objects/Bushes/7.png" width="32" height="25"/>
+  </tile>
+  <tile id="114">
+   <image source="tileset/zone/3 Objects/Bushes/6.png" width="32" height="25"/>
+  </tile>
+  <tile id="115">
+   <image source="tileset/zone/3 Objects/Bushes/5.png" width="32" height="25"/>
+  </tile>
+  <tile id="116">
+   <image source="tileset/zone/3 Objects/Bushes/4.png" width="32" height="33"/>
+  </tile>
+  <tile id="117">
+   <image source="tileset/zone/3 Objects/Bushes/3.png" width="32" height="33"/>
+  </tile>
+  <tile id="118">
+   <image source="tileset/zone/3 Objects/Bushes/2.png" width="32" height="33"/>
+  </tile>
+  <tile id="119">
+   <image source="tileset/zone/3 Objects/Bushes/1.png" width="32" height="33"/>
+  </tile>
+  <tile id="120">
+   <image source="tileset/zone/3 Objects/Fence/7.png" width="48" height="64"/>
+  </tile>
+  <tile id="121">
+   <image source="tileset/zone/3 Objects/Fence/6.png" width="48" height="64"/>
+  </tile>
+  <tile id="122">
+   <image source="tileset/zone/3 Objects/Fence/5.png" width="35" height="64"/>
+  </tile>
+  <tile id="123">
+   <image source="tileset/zone/3 Objects/Fence/4_1.png" width="3" height="41"/>
+  </tile>
+  <tile id="124">
+   <image source="tileset/zone/3 Objects/Fence/4.png" width="35" height="64"/>
+  </tile>
+  <tile id="125">
+   <image source="tileset/zone/3 Objects/Fence/3.png" width="35" height="64"/>
+  </tile>
+  <tile id="126">
+   <image source="tileset/zone/3 Objects/Fence/2_1.png" width="17" height="41"/>
+  </tile>
+  <tile id="127">
+   <image source="tileset/zone/3 Objects/Fence/2.png" width="35" height="64"/>
+  </tile>
+  <tile id="128">
+   <image source="tileset/zone/3 Objects/Fence/1.png" width="35" height="64"/>
+  </tile>
+  <tile id="129">
+   <image source="tileset/zone/3 Objects/Other/Skateboard4.png" width="12" height="20"/>
+  </tile>
+  <tile id="130">
+   <image source="tileset/zone/3 Objects/Other/Skateboard3.png" width="10" height="20"/>
+  </tile>
+  <tile id="131">
+   <image source="tileset/zone/3 Objects/Other/Skateboard2.png" width="11" height="20"/>
+  </tile>
+  <tile id="132">
+   <image source="tileset/zone/3 Objects/Other/Skateboard1.png" width="26" height="7"/>
+  </tile>
+  <tile id="133">
+   <image source="tileset/zone/3 Objects/Other/Rapm3.png" width="144" height="39"/>
+  </tile>
+  <tile id="134">
+   <image source="tileset/zone/3 Objects/Other/Ramp2.png" width="92" height="48"/>
+  </tile>
+  <tile id="135">
+   <image source="tileset/zone/3 Objects/Other/Ramp1.png" width="92" height="48"/>
+  </tile>
+  <tile id="136">
+   <image source="tileset/zone/3 Objects/Other/Box.png" width="32" height="25"/>
+  </tile>
+  <tile id="137">
+   <image source="tileset/zone/3 Objects/Other/Tree3.png" width="175" height="190"/>
+  </tile>
+  <tile id="138">
+   <image source="tileset/zone/3 Objects/Other/Tree4.png" width="175" height="190"/>
+  </tile>
+  <tile id="139">
+   <image source="tileset/zone/3 Objects/Other/Tree2.png" width="124" height="129"/>
+  </tile>
+  <tile id="140">
+   <image source="tileset/zone/3 Objects/Other/Tree1.png" width="62" height="103"/>
+  </tile>
+  <tile id="141">
+   <image source="tileset/zone/3 Objects/Other/Ladder2.png" width="23" height="32"/>
+  </tile>
+  <tile id="142">
+   <image source="tileset/zone/3 Objects/Other/Ladder1.png" width="23" height="32"/>
+  </tile>
+  <tile id="143">
+   <image source="tileset/zone/3 Objects/Other/Garbage_Can2.png" width="15" height="13"/>
+  </tile>
+  <tile id="144">
+   <image source="tileset/zone/3 Objects/Other/Garbage_Can1.png" width="15" height="13"/>
+  </tile>
+  <tile id="145">
+   <image source="tileset/zone/3 Objects/Stones/6.png" width="70" height="44"/>
+  </tile>
+  <tile id="146">
+   <image source="tileset/zone/3 Objects/Stones/5.png" width="46" height="22"/>
+  </tile>
+  <tile id="147">
+   <image source="tileset/zone/3 Objects/Stones/4.png" width="39" height="17"/>
+  </tile>
+  <tile id="148">
+   <image source="tileset/zone/3 Objects/Stones/3.png" width="27" height="16"/>
+  </tile>
+  <tile id="149">
+   <image source="tileset/zone/3 Objects/Stones/2.png" width="22" height="14"/>
+  </tile>
+  <tile id="150">
+   <image source="tileset/zone/3 Objects/Stones/1.png" width="10" height="7"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="293" name="Screen1" tilewidth="32" tileheight="32" tilecount="4" columns="4">
+  <image source="tileset/industrial/4 Animated objects/Screen1.png" width="128" height="32"/>
+  <tile id="0">
+   <animation>
+    <frame tileid="0" duration="150"/>
+    <frame tileid="1" duration="150"/>
+    <frame tileid="2" duration="150"/>
+    <frame tileid="3" duration="150"/>
+   </animation>
+  </tile>
+ </tileset>
+ <tileset firstgid="297" name="Entry" tilewidth="32" tileheight="64" tilecount="8" columns="8">
+  <image source="tileset/industrial/4 Animated objects/Entry.png" width="256" height="64"/>
+  <tile id="0">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="32" height="64"/>
+   </objectgroup>
+   <animation>
+    <frame tileid="0" duration="60"/>
+    <frame tileid="1" duration="60"/>
+    <frame tileid="2" duration="60"/>
+    <frame tileid="3" duration="60"/>
+    <frame tileid="4" duration="60"/>
+    <frame tileid="5" duration="60"/>
+    <frame tileid="6" duration="60"/>
+    <frame tileid="7" duration="60"/>
+   </animation>
+  </tile>
+ </tileset>
+ <tileset firstgid="305" name="Transporter" tilewidth="96" tileheight="32" tilecount="4" columns="4">
+  <image source="tileset/industrial/4 Animated objects/Transporter.png" width="384" height="32"/>
+  <tile id="0">
+   <animation>
+    <frame tileid="0" duration="60"/>
+    <frame tileid="1" duration="60"/>
+    <frame tileid="2" duration="60"/>
+    <frame tileid="3" duration="60"/>
+   </animation>
+  </tile>
+ </tileset>
+ <tileset firstgid="309" name="dooorss" tilewidth="64" tileheight="64" tilecount="6" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="images/Doors/Door 4/Door 1.png" width="64" height="64"/>
+   <animation>
+    <frame tileid="0" duration="150"/>
+    <frame tileid="1" duration="150"/>
+    <frame tileid="2" duration="150"/>
+    <frame tileid="3" duration="150"/>
+    <frame tileid="4" duration="150"/>
+    <frame tileid="5" duration="150"/>
+   </animation>
+  </tile>
+  <tile id="1">
+   <image source="images/Doors/Door 4/Door 2.png" width="64" height="64"/>
+  </tile>
+  <tile id="2">
+   <image source="images/Doors/Door 4/Door 3.png" width="64" height="64"/>
+  </tile>
+  <tile id="3">
+   <image source="images/Doors/Door 4/Door 4.png" width="64" height="64"/>
+  </tile>
+  <tile id="4">
+   <image source="images/Doors/Door 4/Door 5.png" width="64" height="64"/>
+  </tile>
+  <tile id="5">
+   <image source="images/Doors/Door 4/Door 6.png" width="64" height="64"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="315" name="Chest" tilewidth="32" tileheight="32" tilecount="8" columns="8">
+  <image source="tileset/industrial/4 Animated objects/Chest.png" width="256" height="32"/>
+  <tile id="0">
+   <animation>
+    <frame tileid="0" duration="200"/>
+    <frame tileid="1" duration="200"/>
+    <frame tileid="2" duration="200"/>
+    <frame tileid="3" duration="200"/>
+    <frame tileid="4" duration="200"/>
+    <frame tileid="5" duration="200"/>
+    <frame tileid="6" duration="200"/>
+    <frame tileid="7" duration="200"/>
+   </animation>
+  </tile>
+ </tileset>
+ <tileset firstgid="323" name="back" tilewidth="800" tileheight="600" tilecount="1" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image source="tileset/industrial/2 Background/1 c.png" width="800" height="600"/>
+  </tile>
+ </tileset>
+ <layer id="9" name="back" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+323,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="1" name="Tile Layer 3" width="25" height="20">
+  <data encoding="csv">
+77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,77,
+0,0,0,0,0,0,0,0,0,0,0,0,104,104,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,104,104,0,0,0,0,0,0,0,0,0,0,0,
+305,0,0,305,0,0,305,0,0,305,0,0,121,121,38,26,44,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,72,73,73,73,73,73,73,74,45,46,
+0,0,0,0,0,0,0,0,0,139,0,0,0,0,39,0,0,0,0,0,0,0,0,54,55,
+103,103,103,103,103,103,103,103,103,138,0,0,0,0,39,0,0,0,0,0,0,0,0,54,55,
+0,0,0,0,0,0,0,0,103,138,0,0,0,0,39,0,0,86,0,0,0,0,0,54,55,
+0,0,0,0,0,0,0,0,103,138,0,0,0,0,39,0,37,95,0,0,0,0,38,54,55,
+0,0,0,0,0,0,0,0,118,119,119,119,119,119,119,119,119,119,119,119,119,120,39,54,55,
+0,0,38,0,0,0,0,139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,54,55,
+0,0,39,45,46,46,47,138,0,0,0,0,0,0,0,0,0,0,0,38,0,0,39,54,55,
+0,0,39,54,55,55,56,138,29,28,28,28,28,28,28,28,27,0,0,39,45,46,46,46,46,
+0,0,39,54,55,55,56,0,0,0,0,0,0,0,0,0,102,0,0,39,54,55,55,55,55,
+0,0,39,54,55,55,56,0,33,0,0,0,0,0,0,0,102,0,0,39,54,55,55,55,55,
+0,0,39,54,55,55,56,35,35,35,0,35,35,34,32,31,102,0,0,39,54,55,55,55,55,
+0,0,39,54,55,55,56,0,0,0,0,0,0,0,0,0,0,0,0,39,63,64,64,64,64,
+0,0,39,54,55,55,56,0,0,0,21,21,0,0,0,0,0,0,0,39,0,0,0,0,0,
+45,46,47,54,55,55,56,25,0,18,14,14,18,37,2147483666,0,0,0,0,39,0,26,44,30,42,
+63,64,65,54,55,55,57,72,73,73,73,73,73,73,73,73,73,73,73,74,50,50,50,50,50
+</data>
+ </layer>
+ <layer id="6" name="Tile Layer 2" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,68,68,68,68,68,68,68,68,68,68,68,68,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,33,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,141,141,141,0,0,141,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,68,68,68,68,68,68,68,68,68,68,68,68,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,0,0,0,0,0,15,16,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="4" name="Tile Layer 1" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,315,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,293,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,140,0,0,0,0,0,0,297,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="paredes">
+  <object id="46" x="86" y="353.5" width="65" height="222.565"/>
+  <object id="49" x="1.33333" y="194" width="296.667" height="126.333"/>
+  <object id="50" x="258" y="304" width="350" height="80.0117"/>
+  <object id="51" x="544" y="436" width="64" height="73"/>
+  <object id="52" x="225" y="531" width="383" height="45"/>
+  <object id="53" x="472.375" y="130" width="258.625" height="126.002"/>
+  <object id="54" x="608.5" y="304.75" width="95" height="46.6667"/>
+  <object id="55" x="320" y="113" width="126.875" height="143.333"/>
+  <object id="56" x="2" y="115" width="317" height="45"/>
+  <object id="57" x="454" y="32" width="345" height="64.2583"/>
+  <object id="58" x="631.333" y="385.667" width="39.3333" height="222.667"/>
+  <object id="65" x="1.00002" y="319.384" width="62.6666" height="224.807"/>
+  <object id="66" x="168.5" y="353.884" width="63.3333" height="62.5653"/>
+  <object id="67" x="727.833" y="255.833" width="33.3333" height="127.667"/>
+ </objectgroup>
+ <objectgroup id="7" name="objetos">
+  <object id="61" name="player" x="32.6507" y="543.834">
+   <point/>
+  </object>
+  <object id="62" name="computer" x="752" y="89">
+   <point/>
+  </object>
+  <object id="63" name="door" x="40" y="129">
+   <point/>
+  </object>
+  <object id="64" name="note" x="240" y="542">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

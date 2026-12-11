@@ -1,0 +1,26 @@
+[
+  {
+    "id": "desafio_if_simples",
+    "tipo": "condicional_if",
+    "titulo": "Verificação de Segurança - Nível 3.1",
+    "dica": "--- SENSOR DE SEGURANÇA ---\nEscreva uma estrutura condicional que\nverifica se a 'chave' é igual a True.\nSe for verdadeira, a variável\n'porta' deve receber \"aberta\".",
+    "instrucao_terminal": "Desafio: SENSOR DE SEGURANÇA",
+    "resposta_correta": "ifchave==True:porta=\"aberta\""
+  },
+  {
+    "id": "desafio_if_else",
+    "tipo": "condicional_if_else",
+    "titulo": "Controle de Acesso por Nível - Nível 3.2",
+    "dica": "--- PAINEL DE AUTENTICAÇÃO ---\nSe o 'nivel' for maior ou igual a 5,\nautorize o ‘acesso’ para True.",
+    "instrucao_terminal": "Desafio: PAINEL DE AUTENTICAÇÃO",
+    "resposta_correta": "ifnivel>=5:acesso=True"
+  },
+  {
+    "id": "desafio_desconto",
+    "tipo": "operadores_comparacao",
+    "titulo": "Checagem de Temperatura - Nível 3.3",
+    "dica": "--- SISTEMA DE RESFRIAMENTO ---\nVerifique se a 'temp' é maior que 100\n. Se for, ligue o cooler\n setando 'cooler' para True.",
+    "instrucao_terminal": "Desafio: SISTEMA DE RESFRIAMENTO",
+    "resposta_correta": "iftemp>100:cooler=True"
+  }
+]

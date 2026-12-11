@@ -1,0 +1,26 @@
+[
+  {
+    "id": "desafio_bool",
+    "tipo": "booleano",
+    "titulo": "Manual de Segurança - Nível 1.1",
+    "dica": "--- REGISTRO DE SEGURANÇA ---\nA porta principal está bloqueada\npelo sistema de segurança.\n\nAtualmente, a variável 'porta_trancada'\nestá configurada como True.",
+    "instrucao_terminal": "Desafio: REGISTRO DE SEGURANÇA",
+    "resposta_correta": "porta_trancada=False"
+  },
+  {
+    "id": "desafio_int",
+    "tipo": "inteiro",
+    "titulo": "Controle Térmico - Nível 1.2",
+    "dica": "--- CONTROLE TÉRMICO ---\nO sistema da sala está superaquecido.\n\nPara estabilizar a instalação,\na variável 'temperatura' precisa ser\najustada para exatamente 25.",
+    "instrucao_terminal": "Desafio: CONTROLE TÉRMICO",
+    "resposta_correta": "temperatura=25"
+  },
+  {
+    "id": "desafio_string",
+    "tipo": "string",
+    "titulo": "Credencial - Nível 1.3",
+    "dica": "--- PROTOCOLO DE ACESSO ---\nO terminal exige confirmação.\n\nA variável 'senha_acesso' deve\nreceber o texto LIBERAR.",
+    "instrucao_terminal": "Desafio: PROTOCOLO DE ACESSO'",
+    "resposta_correta": "senha_acesso=\"LIBERAR\""
+  }
+]
